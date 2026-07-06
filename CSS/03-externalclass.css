@@ -1,0 +1,13 @@
+/* 03-externalclass.css */
+
+h1{
+    color:blue;
+    text-align: center;
+}
+h2{
+    font-size: 18px;
+    color: green;
+}
+b{
+    color: red;
+}
