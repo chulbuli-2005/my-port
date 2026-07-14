@@ -716,5 +716,171 @@ node.event = (e) =>{
 
 practise task:-
 Q: create a toggle button that changes the screen to dark mode when clicked & light mode when clicked again. 
+Synchronous :-
+- it means the code runs in a particular sequence of instruction give in the program.
+- Each instruction waits for the privious instruction to complete it's execution.
+ex.
+console.log("one")
+console.log("two")
+console.log("three")
+
+output -> one two three
+
+Asynchronous :-
+- Due to synchronous programming , sometimes imp. instruction get blocked due to some privious instruction, which causes a dealy in the UI.
+- asychronous code execution allows to execute next instuction immediatelly and doen't block the flow.
+
+ ex.
+        console.log("one")
+        console.log("two")
+        setTimeout(() =>{
+            console.log("three")
+        }, 4000)//4000 ms = 4 s
+
+        console.log("four")
+        console.log("five")
+
+output -> one, two ,four ,five, three
+
+callback in javascript :-
+
+- a callback function which passed as an argument of another function.
 
 
+callback hel :-
+
+-it's nested callback stacked below one after another forming a pyramid structure.
+- this style of programming becomes difficult to understand & manage.
+
+promise in JS :-
+
+- it is a solution of callback hell.
+- syntax :-
+
+let promise = new promise ((resolve,reject)=>{
+    //statement
+})
+
+
+- a javascript promise object can be ->>
+
+
+1. pending -> the result is undefined
+2. resolved -> the result is a value (fulfilled)
+3. reject -> the result is an error
+
+- promise.then((res)=>{
+    //statement
+})
+- promise.catch((err)=>{
+    //statement
+})
+
+
+Async & Await in JS :-
+
+- async function always return a promise.
+- syntax :-
+
+async function myfunc(){
+    //statement
+}
+
+note :- await pauses the execution of its surrounding async function until the promise is settled.
+<!-- example :-
+async (statement 1 )
+await ->(statement 2 )
+await ->(statement 3 )
+await ->(statement 4) -->
+
+API Handing /fetch API :-
+-  the fetch API provides an interface for fetching data.
+- it uses request & response object.
+- the fetch() methods is used to fetch a data.
+
+- syntax :-
+let demo=fetch(URL)
+
+//josn => javascripts object notation
+
+status code of Node js :-
+- 200 ->ok
+- 201 ->create
+- 202 ->accepted
+- 300 ->multiple choice
+- 302 -> found
+- 400 -> bad request
+- 402 -> payment required
+- 404 -> Not found
+- 406 -> not accept
+- 408 -> request timeout
+- 500 -> internal server error
+- 502 -> bed gateway
+- 504 -> gateway timeout_
+
+pratice Question :-
+1. create a counter in javascript(increment & decreament).
+2. create a simple web page with a button that changes text when clicked.
+
+
+React JS:-
+- react js is a fronted javascript library
+- react was developed by facebook by software engineer jordan walke.
+- react is also known as react js or ReactJS.
+- basically react is a tool for building UI (user interface) components.
+
+NPX:-
+- npx stands for node package execute.
+- purpose -> it is an npm package runner bundled automatically with npm.
+- function-> it allows you to run & execute javascript package directly from the npm, without needing to install them permanently.
+- storage-> it download the package to a temporary cache memory,execute the command & clear  it up right after. 
+NPM:-
+- npm stands for node package manager.
+- puurpose-> it is the default package manager for node js.
+- functinon-> it installs,updates & deletes javascript packages and dependenicies for our output.
+- storage-> it saves package permanently either locally inside our project's "node modules " folder or globally on our system.
+
+React Js History:-
+- latest version of react js is 19.2.7
+- initial release to the public was in july 2013.
+- React js was 1st uesd in 2011 for facebook's newsfeed features.
+- initially react gained lots of hate for the mix of javascript + HTML but in later stage or now these days 45% of software developer used react js as the core library for software development.
+-  ".jsx" is the extension for react js.
+- jsx stands for 'javascript XML' means javascript + HTML.
+-----------------------------------------------------------
+- when you are installing raect it will have multiple way to install and setup but there are 2 common way that wea are using react js is 
+1. CRA(create-react-app)
+2. Vite(fastest way to install react js)
+
+File structure of a react js folder:-
+1. readme.md->
+- we will use readme.md for write some description or outline of our project.
+2. package.json->
+- it will keep scripts, version details & dependency of our project.
+3. package-lock.json-> 
+- it basically store dependency of package.json file.
+4. .gitignore->
+- files & folder ignored by git tracking..
+5. src(source folder)->
+- it is the main source folder where we can create file & write code in it.
+6. public->
+- public is used to take our website logo that show publically and we can store images and video in that public folder by creating separate folder.
+7. Node modules->
+- auto manages external dependencies that need for execute the project and we can say it is the god father of the react js project.
+
+Props in React Js:-
+- props stands for properties.
+- props are passed to components via HTML attributes.
+
+**practise qs for React Js:-
+1. Create a functional component called "Greating" that takes a "name" prop and display "Hello, <name>!"
+expected output-> Hello, Rakesh !
+2. Create a componnet "userCard" that takes props : name,age & city and display them in a card format.
+expected output-> 
+name: Rakesh
+age: 23
+City: Bhubaneswar
+3. create a component Button that accepts a label prop. If no lebel is passed, it should display "Click Me".
+4. Create a parent component app that passes a message prop to a child component "MessageBox". The child should display the mesage.
+expected output->
+App-> MessageBox

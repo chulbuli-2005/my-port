@@ -1,4 +1,4 @@
-// let newBtn= document.querySelector("#mode")
+let newBtn= document.querySelector("#mode")
 // let currMode= "light" //initial state
 
 // newBtn.addEventListener("click",() =>{
@@ -13,4 +13,4 @@
 //     console.log(currMode)
 // })
 
-newBtn.addEventListener
+newBtn.addEventListener("click")
