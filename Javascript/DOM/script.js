@@ -7,8 +7,11 @@
 // let demo3 = document.getElementsByTagName("p")
 // console.log(demo3)
 
-let ele1 = document.querySelector("p")
-console.log(ele1)
+// let ele1 = document.querySelector("p")
+// console.log(ele1)
 
-let ele2 = document.querySelectorAll("p")
-console.log(ele2)
+// let ele2 = document.querySelectorAll("p")
+// console.log(ele2)
+
+let btn1=document.getElementById("btn")
+console.log(btn1)

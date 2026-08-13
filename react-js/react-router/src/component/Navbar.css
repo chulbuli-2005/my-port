@@ -1,0 +1,12 @@
+ul{
+    list-style:none;
+    display:flex;
+    justify-content: space-around;
+    padding-right: 10px;
+    text-align: justify;
+    background-color: beige;
+}
+.active-link{
+    border: 2px solid rgb(255, 0, 0);
+    background-color: aqua;
+}

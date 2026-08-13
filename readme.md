@@ -375,7 +375,7 @@ eg. for,while,var,let,console
 
 datatype in javascript:-
 - datatype is an attribute associated with a piece of data that tells a computer system how to interpret its value.
-- in datatype we use "typeof" operator to know what type of datait is.
+- in datatype we use "typeof" operator to know what type of data it is.
 - mainly in javascript there are 2 types of datatype are there..
 1. primitive datatype
 - in primitive datatype there are 7 types of primiive datatypes are there.
@@ -543,8 +543,7 @@ Working ->
 String literals :-
 ------------------.
 - it's a way to have embedded expression in string.
-- it's denoted by symbol
-
+- it's denoted by symbol ``.
 
 string interpolation:-
 - to create string by doing substitution of placeholder.
@@ -687,6 +686,8 @@ DOM manipulation :-
    - node.before(ele)-> adds before the node
 7. Delete element->
    - node,remove(ele)->remove the node
+
+  
 Event in javascript :-
 - The change in the state of an object is known as event.
 - some famous event are....
@@ -715,8 +716,10 @@ node.event = (e) =>{
 - in methods you can get -> e.target, e.type etc.....
 
 practise task:-
-Q: create a toggle button that changes the screen to dark mode when clicked & light mode when clicked again. 
-Synchronous :-
+Q: create a toggle button that changes the screen to dark mode when clicked & light mode when clicked again.
+
+
+ Synchronous :-
 - it means the code runs in a particular sequence of instruction give in the program.
 - Each instruction waits for the privious instruction to complete it's execution.
 ex.
@@ -793,6 +796,22 @@ await ->(statement 2 )
 await ->(statement 3 )
 await ->(statement 4) -->
 
+practise question:-
+1. create a promise that resolves with "Data fetched sucessfully" after 2 second.
+then use then() to print the result.
+concept-> promise(),reresolve(),then(),setTimeout()
+2. create a function checkAge(age) that returns a promsie.
+- if age is 18 or above,resolve with "you are eligible".
+- otherwise ,reject with "you are not eligible"
+handle both cases using .then() & .catch().
+3. create a promsise that randomly either resolve or reject,then create an async function that uses:
+try{
+
+}catch(error){
+
+}
+to handle the result
+
 API Handing /fetch API :-
 -  the fetch API provides an interface for fetching data.
 - it uses request & response object.
@@ -816,13 +835,67 @@ status code of Node js :-
 - 408 -> request timeout
 - 500 -> internal server error
 - 502 -> bed gateway
-- 504 -> gateway timeout_
+- 504 -> gateway timeout
 
-pratice Question :-
+Closure in Javascript-:
+-  A closure is the combination of a function and it's lexical environment,allowing the function to access variable from it's outer scope even the outer function has finished execution.
+
+~~practice qs--
+1. write a function createCounter() that..
+- initialize private variable count=0
+-return an object with two methods.
+  ->increment()- increases count by 1
+  ->getCount()-return current count.
+2. write a function createMessage(msg) that returns another function,when the returned function is called,it should print the message.
+3. create a function adda(a) that returns another function which takes b and returns a+b.
+
+Spread operator:-
+- the spraed operator(...) in javascript is used to expand element of an array,objects or iterable into individual elements.
+- simply we can say that spread operator allows you to unpack values from arrays or object.
+
+Rest operator:-
+- the rest operator(...) collects multiple values into 
+
+Higher order function:-
+- a function that takes spread operator allows you to unpack values from arrays or object.
+
+~~pratice Question :-
 1. create a counter in javascript(increment & decreament).
 2. create a simple web page with a button that changes text when clicked.
 
 
+find() method in array:-
+-> find() method returns the 1st element that satisfies a condition.
+ex. const numbers-=[20,10,30,40,50]
+const result= numbers.find((num)=> num>25)
+//if no element satisfies the condition,find() returns undefined
+
+reduce() method in array:-
+- reduce is used to combine all array elements into a single value.
+const number=[10,20,30,40]
+const total=number.reduce((sum,num)=>{
+  return sum+num
+})
+console.log(total)
+
+call(),apply() & bind() in javascript-
+- in javascript call(), apply() & bind() are used to control the value of 'this' inside a function.
+imp.coding question for interview-
+1. reverse a string
+2. check palindrome
+3. find largest number
+4. find second largest number
+5. reove duplicate from array
+6. count frequency of character
+7. find duplicate item
+8. flattern an array
+9. sort an array without sort().
+10. find missing number
+11. check anagram
+12. fibonacci series
+13. factorial
+14. prime number
+15. find intersection of two array
 React JS:-
 - react js is a fronted javascript library
 - react was developed by facebook by software engineer jordan walke.
@@ -875,7 +948,7 @@ Props in React Js:-
 **practise qs for React Js:-
 1. Create a functional component called "Greating" that takes a "name" prop and display "Hello, <name>!"
 expected output-> Hello, Rakesh !
-2. Create a componnet "userCard" that takes props : name,age & city and display them in a card format.
+2. Create a component "userCard" that takes props : name,age & city and display them in a card format.
 expected output-> 
 name: Rakesh
 age: 23
@@ -884,3 +957,263 @@ City: Bhubaneswar
 4. Create a parent component app that passes a message prop to a child component "MessageBox". The child should display the mesage.
 expected output->
 App-> MessageBox
+
+
+React Hooks:-
+- Hooks allow function to have access to state & other react features without using classes.
+- they provide direct API to react concept like props,state,context etc...
+- Basically hook is a function that let us "hook into" react state and lifecycle feature from functional component.
+- there are many types of hooks are there but most used hooks are...
+
+1. useState()
+2. useEffect()
+3. useRef()
+4. useMemo()
+5. useContext()
+6. useReducer()
+7. useCallback()
+
+1. useState() Hook in React->
+- the react useState() hook allows us to track the state of a functional component.
+- state generally refers to data or properties that need to be tracking in an application.
+
+import useState->
+import{useState} from 'react'
+initialize useState->
+- we initialize our state by calling useState in our function component.
+- useState accepts an initial state & return two value.
+ 1. the current state
+ 2. a funtion that updates the state
+syntax:-[state, setState] =useState("initial value")
+ex-> const [color,setColor] = useState("red")
+
+useState() questions->
+1. Toggle Button(on/off)
+- create a toogle button that toggle between ON & OFF
+- expected output:- ON-> OFF-> ON
+2. create a TODO list
+- user can add task
+- tasks are displayed i a list
+- each task has a delete button
+3. Show/Hide password
+- toggle button (show/hide)
+- change input type dynamially 
+
+useEffect() Hook in react :-
+--------------------------------
+
+- useEffect() is a react hook that lets us perform side effect in functional component, such as....
+     
+     -> fetching data from an API
+     -> updating the DOM
+     -> setting up timer
+     -> adding event listener
+syntax:-
+import {useEffect} from "react";
+useEffect(()=>{
+  //add side effects here 
+  return()=>{
+    //cleanup code(optional)
+  }
+},[dependencies]);
+1. Runs on Every Render->
+- if you don't proviode any dependency array,the effect runs after every render.
+syntax:-
+useEffect(()=>{
+  console.log("component rendered")
+})
+2. Runs only once(on Mount)
+- pass an empty dependency array[].
+syntax:-
+useEffect(()=>{
+  console.log("Component Mounted")
+},[]);
+3. Runs when dependency changes
+- the effects runs only when the "count/dependency" changes.
+syntax:-
+useEffect(()=>{
+  console.log("Component Mounted")
+
+},[dependency]);
+4. cleanup function in useEffect
+- useful for removing event listener, clearing timer etc..
+syntax:-'
+useEffect(()=>{
+  //add side effects here
+  return ()=>{
+    //cleanup code(optinal)
+  }
+},[dependencies]);
+
+practice qs on useEffect:-
+1. create a component with a button and input field. print"component rendered" in console every time component re-renders.
+2. create 2 states->
+- count
+- name
+print-> effect triggered
+- only when either count or name changes
+3. create 
+- one input(text)
+- one counter(count)
+- print"count effect" only when count changes.not when typing in input.
+4. create a component where,
+- first effect runs only once
+- second effect runs on every render
+- third effect runs only when count changes.
+5. create a login system with a boolean state"isLoggedIn"
+- when user logs in-> print "user logged in"
+- when user logs out-> do nothing
+- condition-> useEffect should runs only when"isLoggedIn" becomes true.
+Hint-> use dependency [isLoggedIn] & condition insid
+e useEffect.
+
+useRef() Hooks in react:-
+- useRef is a react hook that let you sstore a value that doesn't cause re-render when it changes.
+How we use it->
+- it stores a value using .current
+- it does not re-render the component when updated.
+- used for->
+  - accessing dom element
+  - storing previous value
+
+Practice question:-
+1. Create a component that -> 
+    - has a state count
+    - uses useRef to store the previous value of count
+    - show both :
+        - current count
+        - previous count
+2. Create a component that -> 
+    - tracks how many times the component rendered.
+    - use useRef 
+    - display render count in UI
+3. Create a component that -> 
+    - start a timer using setInterval
+    - store interval ID using useRef
+    - has 2 button :
+        - start timer 
+        - stop timer
+4. create a component that ->
+5. create a component that->
+- display"first render" on first load.
+- display "updated" on subsequent renders
+
+use->use boolean ref like: isFirstRender
+useMemo() Hooks in react JS:-
+- useMemo is a react hook that optimizes performance by caching(memoization) a value so it doesn't get recalculated on every render.
+- in simple way words we can say- only recalculated when needed, otherwise reuse the old value.
+syntax:-
+const memoization=useMemo(()=>{
+  //expensive calculation
+  return result;
+},[dependency]);
+- it runs the function when dependency changes.
+- oterwise, it returns the cached value(memoized value/storage value)
+
+why we use useMemo:-
+- it prevent unnecessary calculation.
+- improve performance
+- useful for heavy computation/calculation.
+
+Question of useMemo:-
+1. remove duplicate from list(using useMemo)
+- create an array with duplicate values.
+- arr-[1,2,3,4,4,5]
+- use useMemo to return a unique list
+- add an input field
+2. Calculate total price 
+    - create a list of product 
+    - cart = [
+        {
+            name: 'Shirt', 
+            price: 500
+        }, 
+        {
+            name: 'Shoose', 
+            price: 1500
+        }, 
+        {
+            name: 'Cap', 
+            price: 300
+        }, 
+    ]
+    - calculate total price using useMemo() 
+    - add a text input
+3. Count Even Numbers 
+    - create a large array of numbers (ex. 1 to 10,000)
+    - count how many nubers are even
+    - use useMemo for counting 
+    - add another state (like toggle button)
+
+useCallback hooks in react js:-
+- useCallback is a react hook that remember a function so it doesn't get re-created on every render.
+why ue use it:-
+- in react ,every time a component re-render & function are created again.
+- this can cause unnecessary re-render in child component.
+- so useCallback help to prevent that problem.
+-syntax:-
+const memorizedFunction=useCallback(()=>{
+  //function logic
+},[dependency]) 
+
+useContext Hooks in react:-
+
+qs on useContext Hooks:-
+1. Language switcher->
+- create a context for language(English,Hindi etc...)
+- add a new button to switch language.
+- change displayed text based on selected language.
+2. Shoping cart count->
+- create a cartcontext to store cart items count
+- add "add to cart" button
+- displayed total item in navbar
+3. Nested component without props:-
+- create 3 components: APP->Parent->Child
+- pass data using useContext instead of props.
+- display data in child
+- avoid prop drilling
+
+useReducer Hooks in react-js:-
+- useREducer is a react hook used to manage complex state logics.
+- we can say it is the powerful version of useState.
+- best to use,when->
+- state has multiple values.
+   - logic is complex
+   - many action changes the state
+- syntax:-
+const[state,dispatch] =useReducer(reducer,initialState);
+- where,state->current value
+   dispatch->function to send action
+   reducer->function that updates the state 
+
+~Virtual DOM in react JS:-
+- virtual DOM is a lightweight copy of the real DOM.
+- like we can say ->
+  -real dom->Actual House
+  - virtual dom-> a blueprint(copy of the house)
+process of the virtual DOM->
+- Instead of changing the real dom every time,react uses virtual dom for
+  - updates the virtual dom
+  - compares it with the previous version
+  - changes only the necessary parts in real dom.
+
+**why virtual dom is useful?
+- fast update
+- efficient rendering
+- avoid unnecessary full page reload
+- improve performance
+
+React Router DOM in React JS:-
+- react router dom is a library used in react to handle navigation between pages without reloading the whole website.
+-take a eg:-
+ - /home
+ - /about
+ - /contact
+- react router lets you switch between these pages without refreshing the page.
+
+Axios in react JS:-
+- axios is a popular javascript library used to make HTTP request (API call) from the browser.
+ - it helps you fetch data from API's
+ - works with GET,POST,PUT,PATCH,DELETE 
+ - return data in a clean jso format
+ - mainlly easier than fetch()

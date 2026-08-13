@@ -18,15 +18,18 @@
 // div.innerText="NIT college"
 // div.style.visibility="hidden"
 
-let netBtn=document.createElement("button")
-newBtn.innerText="click me"
-console.log(newBtn)
+// let newBtn=document.createElement("button")
+// newBtn.innerText="click me"
+// console.log(newBtn) 
 
-let div=document.querySelector("div")
+// let div=document.querySelector("div")
 // div.append(newBtn) 
 // div.prepend(newBtn) 
 // div.after(newBtn) 
-div.before(newBtn)
-div.remove(newBtn)
-let para = document.querySelector("para")
-para.remove()
+// div.before(newBtn)
+// div.remove(newBtn)
+// let para = document.querySelector("para")
+// para.remove()
+
+
+
