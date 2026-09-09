@@ -11,7 +11,14 @@
 // })
 
 
-let Text=document.getElementById("id1")
-Text.addEventListener("keydown", function (event) {
-    console.log(event.key);
-  });
+// let Text=document.getElementById("id1")
+// Text.addEventListener("keydown", function (event) {
+//     console.log(event.key);
+//   }); 
+
+let btn=document.getElementById("button")
+btn.addEventListener("click",function(event){
+  console.log("button text-",event.target.textContent);
+  console.log("the event type-",event.type);
+  console.log("the clicked element-",event.target);
+})
